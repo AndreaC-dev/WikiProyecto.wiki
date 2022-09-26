@@ -1,1 +1,1 @@
-Welcome to the WikiProyecto wiki!
+Welcome to the ProyectoFinal wiki!

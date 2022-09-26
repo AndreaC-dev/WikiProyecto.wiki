@@ -1,0 +1,8 @@
+|       Ítem                                                                                   |                          Enlace                      |
+|----------------------------------------------------------------------------------------------|:----------------------------------------------------:|
+|     Hoja de trabajo con modelos de arquitectura, patrones detallados y experimento           |   [Modelos Arquitectura, patrones y experimento.pptx ](https://uniandes-my.sharepoint.com/:p:/g/personal/c_almeidam_uniandes_edu_co/EaeDfYnQ6WVNovWkAwv0Z0wBeGyHPcpm5-6JrUf2xI_Eog) |
+|     Backlog con detalle de historias de usuario para el Mockup o MVP (Web/Móvil)             |   [Backlog HU funcionales](https://proyectofinalmiso.atlassian.net/jira/software/projects/S20/boards/1/backlog)                             |
+|     Actualización del plan de trabajo y tablero en la plataforma seleccionada por el equipo  |   [Tablero de tareas](https://proyectofinalmiso.atlassian.net/jira/software/projects/TP/boards/3)                                  |
+|     Video con evidencias                                                                     |   [https://youtu.be/5N2DkFlaeJ8](https://youtu.be/5N2DkFlaeJ8)                       |
+|     GitHub                                                                                   |       [Repo Github](https://github.com/AndreaC-dev/ProyectoFinal/wiki/Semana-4)                                         |
+|     Avance mockups                                                                           |     [Figma](https://www.figma.com/file/KIRysDBZmMbmzz4U0hEadJ/SportApp?node-id=29%3A319)                                                 |
